@@ -1,0 +1,5 @@
+Forma_Pagamento;ID_Pagamento
+Boleto;1
+Cartão de Crédito;2
+Cartão de Débito;3
+Pix;4
