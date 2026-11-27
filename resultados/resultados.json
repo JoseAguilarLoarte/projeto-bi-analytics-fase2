@@ -1,90 +1,11 @@
 {
-  "qualidade_antes": {
-    "registros": 1000,
-    "nulos": 0,
-    "ids_duplicados": 4,
-    "valor_total_negativo": 16,
-    "valor_total_sem_frete": 1000
-  },
   "kpis": {
-    "faturamento_bruto": 5902674.31,
-    "receita_mercadoria": 5866121.34,
-    "total_frete": 36552.97,
-    "total_descontos": 48658.57,
-    "num_vendas": 984,
-    "itens_vendidos": 2999,
-    "ticket_medio": 5998.65,
-    "valor_medio_item": 1956.03,
-    "clientes_unicos": 984,
-    "produtos_unicos": 20,
-    "devolucoes_qtd": 16,
-    "devolucoes_valor": -855.25,
+    "faturamento_bruto": 5902674.3100000005,
+    "ticket_medio": 5998.652754065041,
+    "num_vendas": 984.0,
     "taxa_devolucao_pct": 1.6,
-    "participacao_frete_pct": 0.62,
-    "categoria_top": "Tecnologia",
-    "participacao_top_categoria_pct": 67.37,
-    "estado_top": "SP",
-    "melhor_mes": "2024-06",
-    "faturamento_melhor_mes": 643508.74,
-    "pior_mes": "2024-11",
-    "faturamento_pior_mes": 324105.92,
-    "previsao_2025_total": 4191926.37,
-    "previsao_2025_crescimento_pct": -28.98,
-    "previsao_mape_holdout_pct": 22.68,
-    "previsao_mae_holdout": 86858.23,
-    "previsao_rmse_holdout": 89605.99,
-    "modelos_regressao": {
-      "Regressao Linear": {
-        "MAE": 2161.3,
-        "RMSE": 3336.3,
-        "R2": 0.759
-      },
-      "Random Forest": {
-        "MAE": 97.76,
-        "RMSE": 199.41,
-        "R2": 0.9991
-      }
-    }
-  },
-  "por_categoria": {
-    "Tecnologia": 3976757.79,
-    "Eletroportáteis": 559561.36,
-    "Esportes": 511892.59,
-    "Casa e Decoração": 411860.63,
-    "Brinquedos": 271140.99,
-    "Cuidados Pessoais": 112525.37,
-    "Moda": 50619.72,
-    "Livros": 8315.86
-  },
-  "por_estado": {
-    "SP": 674266.25,
-    "DF": 635759.17,
-    "PR": 626868.38,
-    "CE": 623464.24,
-    "SC": 602154.33,
-    "BA": 601487.02,
-    "MG": 573569.25,
-    "PE": 534980.5,
-    "RS": 530748.7,
-    "RJ": 499376.47
-  },
-  "por_pagamento": {
-    "Cartão de Débito": 1679377.7,
-    "Boleto": 1460568.64,
-    "Pix": 1427831.36,
-    "Cartão de Crédito": 1334896.61
-  },
-  "top_produtos": {
-    "Notebook Gamer": 1011895.29,
-    "Impressora 3D": 902591.48,
-    "Drone": 737335.54,
-    "Notebook": 726616.74,
-    "Ar Condicionado": 417885.7,
-    "Patinete Elétrico": 397116.85,
-    "Smartphone": 390231.27,
-    "Sofá-Cama": 271042.6,
-    "Carrinho de Bebê": 240243.88,
-    "Relógio Inteligente": 208087.47
+    "previsao_2025_total": 4191926.3691570507,
+    "previsao_mape_holdout_pct": 22.679194616537057
   },
   "faturamento_mensal": {
     "2024-01": 490734.63,
